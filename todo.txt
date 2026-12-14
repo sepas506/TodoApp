@@ -1,5 +1,5 @@
-Aufgabe 1: Git-Grundlagen dokumentieren
-Aufgabe 2: Aufgabenliste verwalten
-Aufgabe 3: Prioritäten ergänzen
-Aufgabe 4: Änderungen nachvollziehen
-Aufgabe 5: Änderungen dokumentieren
+Aufgabe 1: Git-Grundlagen dokumentieren - Priorität: hoch
+Aufgabe 2: Aufgabenliste verwalten - Priorität: mittel
+Aufgabe 3: Prioritäten ergänzen - Priorität: hoch
+Aufgabe 4: Änderungen nachvollziehen - Priorität: niedrig
+Aufgabe 5: Änderungen dokumentieren - Priorität: niedrig
