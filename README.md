@@ -1,4 +1,4 @@
-# TodoApp
+# TodoApp - Aufgabenverwaltung
 
 Eine einfache Beispiel-Anwendung zur Verwaltung von Aufgaben. Dieses Repository wurde im Rahmen der Übung 4 aus Software Engineering erstellt.
 
