@@ -4,3 +4,4 @@ Aufgabe 3: Prioritäten ergänzen - Priorität: hoch
 Aufgabe 4: Änderungen nachvollziehen - Priorität: niedrig
 Aufgabe 5: Änderungen dokumentieren - Priorität: niedrig
 Aufgabe 6: Prioritäten prüfen - Priorität: mittel
+Unfertige Änderung aus Szenario 8
