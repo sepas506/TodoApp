@@ -7,4 +7,3 @@ Aufgabe 6: Prioritäten prüfen - Priorität: mittel
 Unfertige Änderung aus Szenario 8
 
 Aufgabe 7: Teamfunktion von Entwickler B
-Lokale Änderung für Szenario 9
