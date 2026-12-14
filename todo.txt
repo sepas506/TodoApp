@@ -1,0 +1,3 @@
+Aufgabe 1: Git-Grundlagen dokumentieren
+Aufgabe 2: Aufgabenliste verwalten
+Aufgabe 3: Prioritäten ergänzen
