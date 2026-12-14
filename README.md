@@ -97,3 +97,5 @@ Eine einfache Beispiel-Anwendung zur Verwaltung von Aufgaben. Dieses Repository 
 ## Abgabehinweis
 
 Die Commit-Nachrichten sind nach Szenarien benannt, damit die einzelnen Übungsschritte in der Historie nachvollziehbar sind.
+
+- Entwickler A: Teamfunktion umgesetzt
